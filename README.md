@@ -37,5 +37,5 @@ This project was built as part of my Generative AI learning journey. It helped m
 
 ## 👩‍💻 Author
 
-Soujanya  
+Meenakshi Taranal 
 Computer Science and Engineering Student
